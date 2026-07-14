@@ -1,0 +1,27 @@
+{
+  "results": [
+    {
+      "openfda": {
+        "brand_name": ["Polymyxin B"],
+        "generic_name": ["polymyxin b sulfate", "polymyxin b"]
+      },
+      "boxed_warning": [
+        "Polymyxin B is for use in hospitalized patients when given by injection. Monitor closely for serious toxicity."
+      ],
+      "warnings": [
+        "Hypersensitivity reactions can occur, including anaphylaxis, rash, wheezing, and hypotension.",
+        "Polymyxin antibiotics can cause nephrotoxicity and neurotoxicity."
+      ],
+      "contraindications": [
+        "Contraindicated in patients with known hypersensitivity to polymyxin antibiotics."
+      ],
+      "adverse_reactions": [
+        "Anaphylaxis",
+        "Rash",
+        "Wheezing",
+        "Hypotension",
+        "Nephrotoxicity"
+      ]
+    }
+  ]
+}

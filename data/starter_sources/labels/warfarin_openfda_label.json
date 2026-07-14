@@ -1,0 +1,29 @@
+{
+  "results": [
+    {
+      "openfda": {
+        "brand_name": ["Warfarin"],
+        "generic_name": ["warfarin"]
+      },
+      "boxed_warning": [
+        "Warfarin can cause major or fatal bleeding. Careful monitoring of INR and bleeding risk is required."
+      ],
+      "warnings": [
+        "Skin necrosis and other tissue necrosis can occur, especially early in therapy. Evaluate painful ecchymosis, necrotic skin lesions, or sudden skin changes promptly.",
+        "Many drugs and foods can alter anticoagulant effect."
+      ],
+      "contraindications": [
+        "Do not use in patients with active bleeding or conditions where the risk of hemorrhage is unacceptable."
+      ],
+      "adverse_reactions": [
+        "Bleeding",
+        "Skin necrosis",
+        "Hemorrhage",
+        "Purple toe syndrome"
+      ],
+      "drug_interactions": [
+        "Aspirin and NSAIDs can increase bleeding risk when used with warfarin."
+      ]
+    }
+  ]
+}

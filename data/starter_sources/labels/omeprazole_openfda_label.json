@@ -1,0 +1,29 @@
+{
+  "results": [
+    {
+      "openfda": {
+        "brand_name": ["PRILOSEC"],
+        "generic_name": ["omeprazole"]
+      },
+      "boxed_warning": [
+        "Omeprazole is a proton pump inhibitor used for acid-related disorders."
+      ],
+      "warnings": [
+        "Contraindicated in patients with known hypersensitivity to substituted benzimidazoles or any component of the formulation."
+      ],
+      "adverse_reactions": [
+        "hypersensitivity reactions",
+        "rash",
+        "urticaria",
+        "pruritus",
+        "anaphylaxis"
+      ],
+      "drug_interactions": [
+        "Review concurrent medications for clinically significant interactions."
+      ],
+      "dosage_and_administration": [
+        "Use the lowest effective dose for the shortest duration appropriate to the condition."
+      ]
+    }
+  ]
+}

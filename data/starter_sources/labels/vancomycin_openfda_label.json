@@ -1,0 +1,29 @@
+{
+  "results": [
+    {
+      "openfda": {
+        "brand_name": ["VANCOMYCIN"],
+        "generic_name": ["vancomycin"]
+      },
+      "boxed_warning": [
+        "Hypersensitivity to vancomycin and polysorbate 80 is a contraindication."
+      ],
+      "warnings": [
+        "Severe dermatologic reactions can occur. Discontinue vancomycin at the first appearance of skin rashes, mucosal lesions, or blisters. Infusion reactions with hypotension, wheezing, dyspnea, urticaria, pruritus, and erythema may occur."
+      ],
+      "adverse_reactions": [
+        "acute kidney injury",
+        "ototoxicity",
+        "neutropenia",
+        "anaphylaxis",
+        "infusion reaction"
+      ],
+      "drug_interactions": [
+        "Concomitant piperacillin/tazobactam is associated with increased incidence of acute kidney injury."
+      ],
+      "dosage_and_administration": [
+        "Infuse intravenously over 60 minutes or greater to reduce infusion reactions."
+      ]
+    }
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "results": [
+    {
+      "openfda": {
+        "brand_name": ["METFORMIN"],
+        "generic_name": ["metformin"]
+      },
+      "boxed_warning": [
+        "Lactic acidosis can occur due to metformin accumulation and is fatal in approximately 50% of cases."
+      ],
+      "warnings": [
+        "Risk increases with renal impairment, sepsis, dehydration, hypoxic states, hepatic impairment, excessive alcohol intake, and advanced age. Symptoms include malaise, myalgias, respiratory distress, somnolence, and abdominal distress."
+      ],
+      "adverse_reactions": [
+        "lactic acidosis",
+        "anion gap acidosis",
+        "hypothermia",
+        "hypotension",
+        "bradyarrhythmias"
+      ],
+      "drug_interactions": [
+        "Temporarily discontinue metformin for radiologic studies with iodinated contrast and in surgical procedures when intake is restricted."
+      ],
+      "dosage_and_administration": [
+        "Assess renal function before starting and at least annually thereafter."
+      ]
+    }
+  ]
+}

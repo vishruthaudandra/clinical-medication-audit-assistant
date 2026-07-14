@@ -1,0 +1,29 @@
+{
+  "results": [
+    {
+      "openfda": {
+        "brand_name": ["TEGRETOL"],
+        "generic_name": ["carbamazepine"]
+      },
+      "boxed_warning": [
+        "Serious and sometimes fatal dermatologic reactions, including toxic epidermal necrolysis and Stevens-Johnson syndrome, have been reported during treatment with carbamazepine."
+      ],
+      "warnings": [
+        "Drug reaction with eosinophilia and systemic symptoms (DRESS), also known as multiorgan hypersensitivity, has occurred with carbamazepine. The disorder typically presents with fever, rash, lymphadenopathy, and/or facial swelling with other organ involvement."
+      ],
+      "adverse_reactions": [
+        "DRESS",
+        "Stevens-Johnson syndrome",
+        "toxic epidermal necrolysis",
+        "aplastic anemia",
+        "agranulocytosis"
+      ],
+      "drug_interactions": [
+        "Patients with a history of hypersensitivity reactions to anticonvulsants may be at increased risk."
+      ],
+      "dosage_and_administration": [
+        "Use only with careful clinical monitoring for rash, fever, lymphadenopathy, and other hypersensitivity signs."
+      ]
+    }
+  ]
+}

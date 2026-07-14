@@ -1,0 +1,3 @@
+A woman developed sudden respiratory distress, falling oxygen saturation, hypotension, and progressive collapse immediately after intravenous ondansetron administration. The reaction was diagnosed as fatal anaphylaxis, showing the need to treat ondansetron hypersensitivity as a high-risk safety event. The case is directly relevant to alerting and contraindication logic in the CDSS.
+
+Source: Fatal anaphylaxis to intravenous ondansetron: A case report (PMC8122120).

@@ -1,0 +1,27 @@
+{
+  "results": [
+    {
+      "openfda": {
+        "brand_name": ["Colistimethate"],
+        "generic_name": ["colistimethate sodium", "colistin"]
+      },
+      "indications_and_usage": [
+        "Colistimethate sodium is an antibacterial used for susceptible gram-negative infections, including Pseudomonas aeruginosa."
+      ],
+      "warnings": [
+        "Serious hypersensitivity reactions, including anaphylaxis, may occur. Stop treatment if rash, wheeze, hypotension, or other allergy symptoms appear.",
+        "Use cautiously in patients with kidney impairment because nephrotoxicity can occur."
+      ],
+      "contraindications": [
+        "Contraindicated in patients with known hypersensitivity to colistimethate or other polymyxins."
+      ],
+      "adverse_reactions": [
+        "Anaphylaxis",
+        "Rash",
+        "Hypersensitivity",
+        "Nephrotoxicity",
+        "Bronchospasm"
+      ]
+    }
+  ]
+}

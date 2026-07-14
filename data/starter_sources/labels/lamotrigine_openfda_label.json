@@ -1,0 +1,28 @@
+{
+  "results": [
+    {
+      "openfda": {
+        "brand_name": ["LAMICTAL"],
+        "generic_name": ["lamotrigine"]
+      },
+      "boxed_warning": [
+        "Cases of life-threatening serious rashes, including Stevens-Johnson syndrome and toxic epidermal necrolysis, have been caused by lamotrigine."
+      ],
+      "warnings": [
+        "Serious skin rashes are more common in pediatric patients than in adults. Discontinue lamotrigine at the first sign of rash unless the rash is clearly not drug related."
+      ],
+      "adverse_reactions": [
+        "serious rash",
+        "Stevens-Johnson syndrome",
+        "toxic epidermal necrolysis",
+        "DRESS"
+      ],
+      "drug_interactions": [
+        "Concomitant use with valproate and rapid titration may increase rash risk."
+      ],
+      "dosage_and_administration": [
+        "Start low and titrate slowly to reduce rash risk."
+      ]
+    }
+  ]
+}

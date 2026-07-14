@@ -1,0 +1,6 @@
+.env
+__pycache__/
+*.pyc
+.zencoder/
+.zenflow/
+data/chroma_db/

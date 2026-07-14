@@ -1,0 +1,30 @@
+{
+  "results": [
+    {
+      "openfda": {
+        "brand_name": ["Amoxicillin"],
+        "generic_name": ["amoxicillin"]
+      },
+      "indications_and_usage": [
+        "Amoxicillin is a penicillin-class antibacterial used for susceptible bacterial infections."
+      ],
+      "warnings": [
+        "Serious hypersensitivity reactions can occur, including anaphylaxis and severe cutaneous adverse reactions. Stop amoxicillin and evaluate promptly if rash, fever, facial swelling, lymphadenopathy, or other allergy symptoms develop.",
+        "Drug-induced enterocolitis syndrome and other antibiotic-associated reactions may occur."
+      ],
+      "contraindications": [
+        "Contraindicated in patients with known serious hypersensitivity to amoxicillin or other beta-lactam antibacterials."
+      ],
+      "adverse_reactions": [
+        "Rash",
+        "Urticaria",
+        "Hypersensitivity",
+        "Anaphylaxis",
+        "Severe skin reactions"
+      ],
+      "drug_interactions": [
+        "Patients with prior beta-lactam allergy may be at increased risk for hypersensitivity reactions."
+      ]
+    }
+  ]
+}

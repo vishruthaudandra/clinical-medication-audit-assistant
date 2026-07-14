@@ -1,0 +1,29 @@
+{
+  "results": [
+    {
+      "openfda": {
+        "brand_name": ["ZYLOPRIM"],
+        "generic_name": ["allopurinol"]
+      },
+      "boxed_warning": [
+        "Serious and sometimes fatal dermatologic reactions, including toxic epidermal necrolysis, Stevens-Johnson syndrome, and drug reaction with eosinophilia and systemic symptoms (DRESS), have been reported in patients taking allopurinol."
+      ],
+      "warnings": [
+        "Discontinue allopurinol at the first appearance of skin rash or other signs that may indicate a hypersensitivity reaction. The HLA-B*58:01 allele is a genetic marker for severe skin reactions indicative of hypersensitivity to allopurinol."
+      ],
+      "adverse_reactions": [
+        "DRESS",
+        "Stevens-Johnson syndrome",
+        "toxic epidermal necrolysis",
+        "generalized vasculitis",
+        "irreversible hepatotoxicity"
+      ],
+      "drug_interactions": [
+        "Patients who have developed a severe reaction to allopurinol should not be restarted on the drug."
+      ],
+      "dosage_and_administration": [
+        "Use for gout and hyperuricemia management."
+      ]
+    }
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "results": [
+    {
+      "openfda": {
+        "brand_name": ["AVELOX"],
+        "generic_name": ["moxifloxacin"]
+      },
+      "boxed_warning": [
+        "Fluoroquinolones, including moxifloxacin, are associated with an increased risk of tendinitis and tendon rupture."
+      ],
+      "warnings": [
+        "The Achilles tendon is frequently involved. Risk is increased in older adults and in patients taking corticosteroid drugs. Tendinitis or tendon rupture can occur within hours or days of starting therapy or months after completion."
+      ],
+      "adverse_reactions": [
+        "tendinitis",
+        "tendon rupture",
+        "peripheral neuropathy",
+        "central nervous system effects",
+        "hypersensitivity reactions"
+      ],
+      "drug_interactions": [
+        "Avoid in patients with a history of tendon disorders or prior tendon rupture."
+      ],
+      "dosage_and_administration": [
+        "Discontinue immediately if pain, swelling, inflammation, or rupture of a tendon occurs."
+      ]
+    }
+  ]
+}

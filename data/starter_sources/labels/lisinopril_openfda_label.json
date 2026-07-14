@@ -1,0 +1,26 @@
+{
+  "results": [
+    {
+      "openfda": {
+        "brand_name": ["Lisinopril"],
+        "generic_name": ["lisinopril"]
+      },
+      "boxed_warning": [
+        "ACE inhibitors can cause injury and death to the developing fetus. Lisinopril should be discontinued as soon as pregnancy is detected."
+      ],
+      "warnings": [
+        "Lisinopril can cause angioedema, hypotension, hyperkalemia, and renal function deterioration in susceptible patients."
+      ],
+      "contraindications": [
+        "Do not use during pregnancy.",
+        "Do not use in patients with a history of angioedema related to previous ACE inhibitor therapy."
+      ],
+      "adverse_reactions": [
+        "Cough",
+        "Angioedema",
+        "Hyperkalemia",
+        "Renal impairment"
+      ]
+    }
+  ]
+}

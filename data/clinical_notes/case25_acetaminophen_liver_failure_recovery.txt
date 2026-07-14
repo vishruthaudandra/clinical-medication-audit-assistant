@@ -1,0 +1,3 @@
+A patient with acetaminophen-related acute liver failure received late N-acetylcysteine and recovered successfully. The case documents severe toxicity from acetaminophen overdose but also shows a positive management outcome after guideline-based supportive treatment. It is useful for modeling medication safety, escalation, and recovery trajectories.
+
+Source: Late N-acetylcysteine for successful recovery of acetaminophen-related acute liver failure: A case report (PMC10520410).

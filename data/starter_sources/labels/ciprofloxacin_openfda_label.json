@@ -1,0 +1,29 @@
+{
+  "results": [
+    {
+      "openfda": {
+        "brand_name": ["CIPRO"],
+        "generic_name": ["ciprofloxacin"]
+      },
+      "boxed_warning": [
+        "Fluoroquinolones, including ciprofloxacin, are associated with an increased risk of tendinitis and tendon rupture in all ages. This risk is higher in older adults and in patients taking corticosteroid drugs."
+      ],
+      "warnings": [
+        "Tendon problems may occur within hours or days after starting treatment or months after completion. The Achilles tendon is a common site. Stop ciprofloxacin promptly if tendon pain, swelling, inflammation, or rupture occurs."
+      ],
+      "adverse_reactions": [
+        "Tendinitis",
+        "Tendon rupture",
+        "Achilles tendon injury",
+        "Peripheral neuropathy",
+        "Central nervous system effects"
+      ],
+      "drug_interactions": [
+        "Concomitant corticosteroid therapy increases the risk of tendon rupture."
+      ],
+      "dosage_and_administration": [
+        "Reserve fluoroquinolones for situations where alternatives are not appropriate."
+      ]
+    }
+  ]
+}

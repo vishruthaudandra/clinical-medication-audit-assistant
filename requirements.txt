@@ -1,0 +1,10 @@
+groq
+chromadb
+sentence-transformers
+pypdf
+beautifulsoup4
+streamlit
+requests
+python-dotenv
+plotly
+reportlab
